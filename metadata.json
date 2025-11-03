@@ -1,0 +1,7 @@
+{
+  "name": "Arbor: Your Digital Gardening Companion",
+  "description": "An AI-powered app to help you grow, learn, trade, and share your gardening journey. Features include a smart grow guide, AI disease detection, a crop tracker, and a community marketplace.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
